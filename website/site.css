@@ -240,7 +240,6 @@ html:not(.js) .practice-list{display:none;}
 .scope{display:grid;border-top:1px solid var(--line-soft);}
 .scope li{position:relative;padding:.72rem 0 .72rem 1.5rem;border-bottom:1px solid var(--line-soft);font-size:.96rem;line-height:1.5;}
 .scope li::before{content:"";position:absolute;left:.15rem;top:1.28rem;width:.36rem;height:.36rem;transform:rotate(45deg);background:var(--gold);}
-.panel-note{font-size:.8rem;line-height:1.5;color:var(--dim);}
 
 /* ── PEOPLE ── */
 .people{display:grid;gap:1.25rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,25rem),1fr));}
